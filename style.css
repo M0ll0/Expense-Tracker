@@ -1,0 +1,149 @@
+body{
+     background-color: aliceblue;   
+     display: flexbox;
+}
+
+header{
+    margin:0px;
+    padding:0px;
+    justify-items: center;
+}
+
+#navbar{
+    display:flexbox;
+    margin:0px;
+    top:0px;
+    left:0px;
+    background-color: aliceblue;
+    width: 25%;
+}
+
+#navbar ul{
+    list-style: none;
+    padding:0px;
+    z-index: -1;
+
+}
+
+#canvas{
+    height: 300px;
+    width: 550px;
+    border: 1px solid black;
+    box-shadow: 10px 10px 7px black;
+}
+.nav-item{
+    padding: 10px 0px;
+    z-index: -1;
+}
+#filters label{
+    float:left;
+    margin-top: 1em;
+    margin-left: 5px;
+
+}
+#navbar button{
+    background-color: transparent;
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: black;
+    font-variant: small-caps;
+    border:1px solid blue;
+    padding: 5px;
+    width: 200px;
+    z-index: 7;
+}
+
+#main-page div:not(#home){
+    display:none;
+}
+#navbar button::after{
+    background-color: rgb(252, 252, 252);
+    content: "";
+    position: absolute;
+    transform: rotate(90deg) translate(-95%,-13%) scaleY(0.0005) ;
+    transition:all 0.6s 0.1s ease-in;
+    height: 50px;
+    width: 1px;
+    z-index: 1;
+}
+
+#navbar button:hover::after{
+    transform: translate(-95%,-13%) rotate(90deg) scaleY(2.75);
+
+}
+
+#navbar button:hover{
+    color: white;
+    background-color: blue;
+    box-shadow: 2px 2px 2px black;
+}
+
+#navbar,#main-page{
+    min-height: 60vh;
+    height: 80vh;
+}
+
+#center-fold{
+    display: flex;
+}
+
+#main-page{
+    border: 0px solid black;
+    width: 75%;
+    background-color: aliceblue;
+}
+footer{
+    justify-items: center;
+    margin: 0px;
+    padding: 0px;
+}
+
+#rights{
+    font-style: italic;
+}
+
+.nav-text{
+    font-style: italic;
+    font-weight: 600;
+}
+
+.nav-text::before,.nav-text::after{
+    content:"'"
+}
+
+select,input{
+    float: left;
+}
+select,input:not(input[type="radio"]){
+    margin-top: 1em;
+}
+#add label,#payment-type-div,input[type="submit"]{
+      float: left;
+      clear: left;
+      margin-right: 5px;
+}
+
+#add label:not(#payment-type-div label),#payment-type-div,input[type="submit"]{
+    margin-top: 1em;
+}
+
+#add{
+    width: 60%;
+    margin-left: 10%;
+}
+#expenses-table td{
+    text-align: center;
+}
+#expenses-table th{
+    align-content: center;
+    
+    border: 1px dotted black;
+    width: 100px;
+}
+
+.greyed{
+    background-color: rgb(216, 215, 215);
+    border-top: 2px double black;
+}
